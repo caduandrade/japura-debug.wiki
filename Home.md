@@ -1,7 +1,11 @@
 ### News
 
 #### next version
-* new methods:
+* TitleBar - new methods:
+ * public String getTitle()
+* TitlePanel - new methods:
+ * public void setTitle(String title)
+ * public String getTitle()
  * public void setTitleForeground(Color color)
  * public Color getTitleForeground()
  * public void setTitleBackground(Color color)
